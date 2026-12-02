@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>The Odin Project</title>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 
     <style type="text/tailwindcss">
@@ -12,161 +12,198 @@
         }
     </style>
 </head>
-<body class="bg-[#FFFFFF] font-sans antialiased">
-    <nav class="flex flex-row bg-[#F8F9FA] w-full h-23 pt-10">
-        <h1 class="text-black text-2xl pl-14">THE ODIN PROJECT</h1>
+<body class="bg-[#FFFFFF] font-sans antialiased text-slate-800">
+    
+    <!-- Navbar -->
+    <nav class="relative bg-[#F8F9FA] w-full py-5 px-6 md:px-10">
+        <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between">
+            <!-- Brand Logo -->
+            <a href="#" class="text-black text-lg sm:text-xl md:text-2xl font-serif tracking-wide">
+                THE ODIN PROJECT
+            </a>
 
-        <a class="font-light pl-50 pr-20" href="#">All Paths</a>
-        <a class="font-light pr-20" href="#">About</a>
-        <a class="font-light pr-20" href="#">Community</a>
-        <a class="font-light pr-20" href="#">Support Us</a>
-        <a class="font-light pr-20" href="#">Sign in</a>
-        <button class="bg-[#005F5A] text-white px-3 py-1 rounded mb-5">Get Started</button>
+            <!-- Mobile Menu Toggle -->
+            <input type="checkbox" id="menu-toggle" class="hidden peer" />
+            <label for="menu-toggle" aria-label="Toggle Menu" class="md:hidden cursor-pointer p-2 text-gray-700 hover:text-black focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+            </label>
+
+            <!-- Navigation Links -->
+            <div class="hidden peer-checked:flex md:flex flex-col md:flex-row w-full md:w-auto items-start md:items-center gap-4 md:gap-8 mt-4 md:mt-0 pt-4 md:pt-0 border-t md:border-t-0 border-gray-200">
+                <a class="font-light text-gray-700 hover:text-black transition-colors" href="#">All Paths</a>
+                <a class="font-light text-gray-700 hover:text-black transition-colors" href="#">About</a>
+                <a class="font-light text-gray-700 hover:text-black transition-colors" href="#">Community</a>
+                <a class="font-light text-gray-700 hover:text-black transition-colors" href="#">Support Us</a>
+                <a class="font-light text-gray-700 hover:text-black transition-colors" href="#">Sign in</a>
+
+                <a class="bg-[#005F5A] hover:bg-[#004c48] text-white px-4 py-2 rounded transition-colors w-full md:w-auto text-center cursor-pointer" href="#">
+                    Toggle
+                </a>
+                <a class="bg-[#005F5A] hover:bg-[#004c48] text-white px-4 py-2 rounded transition-colors w-full md:w-auto text-center cursor-pointer" href="#">
+                    Get Started
+                </a>
+            </div>
+        </div>
     </nav>
 
-    <main class="flex flex-col items-center justify-center p-10 text-center">
-        <h1 class="text-7xl font-medium tracking-tight text-slate-800 max-w-5xl pt-20">
+    <!-- Main Content -->
+    <main class="flex flex-col items-center justify-center px-6 py-10 md:p-10 text-center">
+        
+        <!-- Hero Section -->
+        <h1 class="text-4xl sm:text-5xl md:text-7xl font-medium tracking-tight text-slate-800 max-w-5xl pt-8 md:pt-20 leading-tight">
             Your <span class="text-amber-700">Career in Web Development</span> Starts Here
         </h1>
-        <p class="mt-4 text-2xl text-slate-600 max-w-2xl">
+        <p class="mt-6 text-lg sm:text-xl md:text-2xl text-slate-600 max-w-2xl">
             Our full stack curriculum is free and supported by a passionate open source community.
         </p>
-        <button class="bg-[#005F5A] text-white px-6 py-3 rounded-md hover:bg-[#004d46] transition-colors mt-15">
+        <button class="bg-[#005F5A] text-white px-6 py-3 rounded-md hover:bg-[#004d46] transition-colors mt-8 md:mt-12 text-base sm:text-lg font-medium cursor-pointer">
             View Full Curriculum
         </button>
 
-        <img class="h-250 pt-50 w-full" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3gJr3iuf-vvF7dE1RzzPwxO8Hq0Af3tC2RlNNDJHgyw&s=10" alt="">
+        <!-- Hero Illustration -->
+        <div class="w-full max-w-6xl mt-12 md:mt-20">
+            <img class="w-full h-auto max-h-[600px] object-cover rounded-lg" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3gJr3iuf-vvF7dE1RzzPwxO8Hq0Af3tC2RlNNDJHgyw&s=10" alt="Web Development Illustration">
+        </div>
 
-        <div class="flex flex-col items-center justify-center p-10 text-center">
-            <h3 class="text-4xl pt-20 font-bold mb-4 text-center">How it Works</h3>
-            <p class="max-w-2xl text-2xl">This is the website we wish we had when we were learning on our own. 
+        <!-- How It Works Section -->
+        <div class="w-full max-w-7xl flex flex-col items-center justify-center py-12 md:p-10 text-center">
+            <h2 class="text-3xl md:text-4xl pt-8 md:pt-16 font-bold mb-4">How it Works</h2>
+            <p class="max-w-2xl text-base sm:text-lg md:text-xl text-slate-600 leading-relaxed">
+                This is the website we wish we had when we were learning on our own. 
                 We scour the internet for the best resources and put them together in a comprehensive curriculum that will take you from zero to job-ready as a web developer.
-
-
             </p>
 
-            <div class="flex flex-row pt-20 justify-center gap-20">
-                <div>
-                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3J947hF6qOxBvFwH-kvIP1isg7aa77I4wiMrVwmjAAQ&s=10"  class=" w-90 h-50">
-                    <h5>Learn</h5>
-                    <p>Learn from a curriculam with the best curated online tutorials, blogs and courses</p>
+            <!-- 3-Column Responsive Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 lg:gap-16 pt-12 md:pt-20 w-full">
+                <div class="flex flex-col items-center">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3J947hF6qOxBvFwH-kvIP1isg7aa77I4wiMrVwmjAAQ&s=10" class="w-full max-w-[240px] h-44 object-contain mb-4" alt="Learn">
+                    <h3 class="text-xl font-semibold mb-2">Learn</h3>
+                    <p class="text-slate-600 max-w-xs">Learn from a curriculum with the best curated online tutorials, blogs and courses.</p>
                 </div>
-                <div>
-                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3J947hF6qOxBvFwH-kvIP1isg7aa77I4wiMrVwmjAAQ&s=10" class="w-90 pl-20 h-50" alt="">
-                    <h5>Build</h5>
-                    <p>Build dozens of portfolio -worthy projects along the way, from simple script to full programs and developed websites </p>
+
+                <div class="flex flex-col items-center">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3J947hF6qOxBvFwH-kvIP1isg7aa77I4wiMrVwmjAAQ&s=10" class="w-full max-w-[240px] h-44 object-contain mb-4" alt="Build">
+                    <h3 class="text-xl font-semibold mb-2">Build</h3>
+                    <p class="text-slate-600 max-w-xs">Build dozens of portfolio-worthy projects along the way, from simple scripts to full programs and developed websites.</p>
                 </div>
-                <div>
-                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3J947hF6qOxBvFwH-kvIP1isg7aa77I4wiMrVwmjAAQ&s=10" class="w-90 h-50" alt="">
-                    <h5>Connect</h5>
-                    <p>Your'e not alone. Learn and get help from our friends our family community of beginner and experienced developers.</p>
+
+                <div class="flex flex-col items-center">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3J947hF6qOxBvFwH-kvIP1isg7aa77I4wiMrVwmjAAQ&s=10" class="w-full max-w-[240px] h-44 object-contain mb-4" alt="Connect">
+                    <h3 class="text-xl font-semibold mb-2">Connect</h3>
+                    <p class="text-slate-600 max-w-xs">You're not alone. Learn and get help from our friendly community of beginner and experienced developers.</p>
                 </div>
             </div>
         </div>
     </main>
 
-
-    <section class="flex justify-center items-center p-10">
-        <div class="flex flex-col items-center justify-center p-10 text-center">
-            <h3 class="text-4xl pt-20 font-bold mb-4 text-center">Support Us!</h3>
-            <p class="max-w-2xl text-2xl">The Odin Project is funded by the community. Join us in empowering learners around the globe by supporting The Odin Project!</p>
-            <button class="bg-[#005F5A] text-white px-6 py-3 rounded-md hover:bg-[#004d46] transition-colors mt-15">
+    <!-- Support Us Section -->
+    <section class="bg-[#F8F9FA] flex justify-center items-center px-6 py-16 md:p-16">
+        <div class="flex flex-col items-center justify-center max-w-3xl text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-4">Support Us!</h2>
+            <p class="text-base sm:text-lg md:text-xl text-slate-600 leading-relaxed">
+                The Odin Project is funded by the community. Join us in empowering learners around the globe by supporting The Odin Project!
+            </p>
+            <button class="bg-[#005F5A] text-white px-6 py-3 rounded-md hover:bg-[#004d46] transition-colors mt-8 md:mt-10 font-medium cursor-pointer">
                 Support Us
-        
+            </button>
+        </div>
     </section>
 
+    <!-- Footer -->
+    <footer class="bg-white font-sans text-gray-600 py-12 md:py-16 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-col lg:flex-row justify-between gap-12 lg:gap-16 pb-12 md:pb-16">
+                
+                <!-- Brand & Socials -->
+                <div class="max-w-xs">
+                    <a href="#" class="inline-flex items-center gap-3 mb-5">
+                        <svg class="w-11 h-11 shrink-0" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M16 24L8 8L24 18" fill="#E3B261"/>
+                            <path d="M48 24L56 8L40 18" fill="#E3B261"/>
+                            <path d="M18 22H46L44 36H20L18 22Z" fill="#D4D4D8"/>
+                            <circle cx="32" cy="38" r="14" fill="#FDE68A"/>
+                            <path d="M18 38C18 48 24 58 32 58C40 58 46 48 46 38H18Z" fill="#E4E4E7"/>
+                            <circle cx="27" cy="34" r="2" fill="#3F3F46"/>
+                            <circle cx="37" cy="34" r="2" fill="#3F3F46"/>
+                        </svg>
+                        <span class="font-serif font-bold text-base tracking-wider text-gray-800">THE ODIN PROJECT</span>
+                    </a>
 
+                    <p class="text-sm leading-relaxed text-gray-600 mb-6">
+                        High quality coding education maintained by an open source community.
+                    </p>
 
-    <div class="bg-white font-sans text-gray-600 py-16 px-6">
-  <div class="max-w-7xl mx-auto">
-    <div class="flex flex-col lg:flex-row justify-between gap-12 lg:gap-16 pb-16">
-      <div class="max-w-xs">
-        <a href="#" class="inline-flex items-center gap-3 mb-5">
-          <svg class="w-11 h-11 shrink-0" viewBox="0 0 64 64" fill="none" xmlns="http://w3.org">
-            <path d="M16 24L8 8L24 18" fill="#E3B261"/>
-            <path d="M48 24L56 8L40 18" fill="#E3B261"/>
-            <path d="M18 22H46L44 36H20L18 22Z" fill="#D4D4D8"/>
-            <circle cx="32" cy="38" r="14" fill="#FDE68A"/>
-            <path d="M18 38C18 48 24 58 32 58C40 58 46 48 46 38H18Z" fill="#E4E4E7"/>
-            <circle cx="27" cy="34" r="2" fill="#3F3F46"/>
-            <circle cx="37" cy="34" r="2" fill="#3F3F46"/>
-          </svg>
-          <span class="font-serif font-bold text-base tracking-wider text-gray-800">THE ODIN PROJECT</span>
-        </a>
+                    <div class="flex items-center gap-5">
+                        <a href="#" aria-label="GitHub" class="text-gray-400 hover:text-gray-600 transition-colors">
+                            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
+                                <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Discord" class="text-gray-400 hover:text-gray-600 transition-colors">
+                            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994.021-.041.001-.09-.041-.106a13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Facebook" class="text-gray-400 hover:text-gray-600 transition-colors">
+                            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="X" class="text-gray-400 hover:text-gray-600 transition-colors">
+                            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
 
-        <p class="text-sm leading-relaxed text-gray-600 mb-6">
-          High quality coding education maintained by an open source community.
-        </p>
+                <!-- Footer Link Columns -->
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-8 lg:gap-12 w-full lg:w-auto">
+                    <div>
+                        <h3 class="text-sm font-semibold text-gray-900 mb-4">About us</h3>
+                        <ul class="space-y-3.5 text-sm">
+                            <li><a href="#" class="text-gray-600 hover:text-gray-900 transition-colors">About</a></li>
+                            <li><a href="#" class="text-gray-600 hover:text-gray-900 transition-colors">Team</a></li>
+                            <li><a href="#" class="text-gray-600 hover:text-gray-900 transition-colors">Blog</a></li>
+                            <li><a href="#" class="text-gray-600 hover:text-gray-900 transition-colors">Success Stories</a></li>
+                        </ul>
+                    </div>
 
-        <div class="flex items-center gap-5">
-          <a href="#" aria-label="GitHub" class="text-gray-400 hover:text-gray-600 transition-colors">
-            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
-              <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
-            </svg>
-          </a>
-          <a href="#" aria-label="Discord" class="text-gray-400 hover:text-gray-600 transition-colors">
-            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
-              <path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994.021-.041.001-.09-.041-.106a13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/>
-            </svg>
-          </a>
-          <a href="#" aria-label="Facebook" class="text-gray-400 hover:text-gray-600 transition-colors">
-            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
-              <path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/>
-            </svg>
-          </a>
-          <a href="#" aria-label="X" class="text-gray-400 hover:text-gray-600 transition-colors">
-            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
-              <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
-            </svg>
-          </a>
+                    <div>
+                        <h3 class="text-sm font-semibold text-gray-900 mb-4">Support</h3>
+                        <ul class="space-y-3.5 text-sm">
+                            <li><a href="#" class="text-gray-600 hover:text-gray-900 transition-colors">FAQ</a></li>
+                            <li><a href="#" class="text-gray-600 hover:text-gray-900 transition-colors">Contribute</a></li>
+                            <li><a href="#" class="text-gray-600 hover:text-gray-900 transition-colors">Contact us</a></li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h3 class="text-sm font-semibold text-gray-900 mb-4">Guides</h3>
+                        <ul class="space-y-3.5 text-sm">
+                            <li><a href="#" class="text-gray-600 hover:text-gray-900 transition-colors">Community guides</a></li>
+                            <li><a href="#" class="text-gray-600 hover:text-gray-900 transition-colors">Installation guides</a></li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h3 class="text-sm font-semibold text-gray-900 mb-4">Legal</h3>
+                        <ul class="space-y-3.5 text-sm">
+                            <li><a href="#" class="text-gray-600 hover:text-gray-900 transition-colors">Terms</a></li>
+                            <li><a href="#" class="text-gray-600 hover:text-gray-900 transition-colors">Privacy</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Copyright -->
+            <div class="border-t border-gray-200 pt-7">
+                <p class="text-xs text-gray-500">&copy; 2026 The Odin Project. All rights reserved.</p>
+            </div>
         </div>
-      </div>
+    </footer>
 
-      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8 lg:gap-12">
-        <div>
-          <h3 class="text-sm font-semibold text-gray-900 mb-4">About us</h3>
-          <ul class="space-y-3.5 text-sm">
-            <li><a href="#" class="text-gray-600 hover:text-gray-900 transition-colors">About</a></li>
-            <li><a href="#" class="text-gray-600 hover:text-gray-900 transition-colors">Team</a></li>
-            <li><a href="#" class="text-gray-600 hover:text-gray-900 transition-colors">Blog</a></li>
-            <li><a href="#" class="text-gray-600 hover:text-gray-900 transition-colors">Success Stories</a></li>
-          </ul>
-        </div>
-
-        <div>
-          <h3 class="text-sm font-semibold text-gray-900 mb-4">Support</h3>
-          <ul class="space-y-3.5 text-sm">
-            <li><a href="#" class="text-gray-600 hover:text-gray-900 transition-colors">FAQ</a></li>
-            <li><a href="#" class="text-gray-600 hover:text-gray-900 transition-colors">Contribute</a></li>
-            <li><a href="#" class="text-gray-600 hover:text-gray-900 transition-colors">Contact us</a></li>
-          </ul>
-        </div>
-
-        <div>
-          <h3 class="text-sm font-semibold text-gray-900 mb-4">Guides</h3>
-          <ul class="space-y-3.5 text-sm">
-            <li><a href="#" class="text-gray-600 hover:text-gray-900 transition-colors">Community guides</a></li>
-            <li><a href="#" class="text-gray-600 hover:text-gray-900 transition-colors">Installation guides</a></li>
-          </ul>
-        </div>
-
-        <div>
-          <h3 class="text-sm font-semibold text-gray-900 mb-4">Legal</h3>
-          <ul class="space-y-3.5 text-sm">
-            <li><a href="#" class="text-gray-600 hover:text-gray-900 transition-colors">Terms</a></li>
-            <li><a href="#" class="text-gray-600 hover:text-gray-900 transition-colors">Privacy</a></li>
-          </ul>
-        </div>
-      </div>
-    </div>
-
-    <div class="border-t border-gray-200 pt-7">
-      <p class="text-xs text-gray-500">&copy; 2026 The Odin Project. All rights reserved.</p>
-    </div>
-  </div>
-</div>
-
-
-    
 </body>
 </html>
